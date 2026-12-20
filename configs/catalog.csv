@@ -1,0 +1,155 @@
+sku_id,name,category,subcategory,brand,brand_tier,unit_of_measure,is_kvi,base_cost_usd,min_margin_pct,w_copper,w_aluminum,w_usd_fx,w_local_ars,meli_query
+CBL-UNI-PRY-15,Cable Unipolar 1.5mm Prysmian Rollo 100m,cables,unipolar,Prysmian,premium,rollo_100m,true,32.4,0.14,0.65,0.0,0.2,0.15,cable unipolar 1.5mm prysmian 100 metros
+CBL-UNI-PRY-25,Cable Unipolar 2.5mm Prysmian Rollo 100m,cables,unipolar,Prysmian,premium,rollo_100m,true,51.3,0.14,0.65,0.0,0.2,0.15,cable unipolar 2.5mm prysmian 100 metros
+CBL-UNI-PRY-4,Cable Unipolar 4mm Prysmian Rollo 100m,cables,unipolar,Prysmian,premium,rollo_100m,true,81.0,0.14,0.65,0.0,0.2,0.15,cable unipolar 4mm prysmian 100 metros
+CBL-UNI-PRY-6,Cable Unipolar 6mm Prysmian Rollo 100m,cables,unipolar,Prysmian,premium,rollo_100m,false,118.8,0.14,0.65,0.0,0.2,0.15,cable unipolar 6mm prysmian 100 metros
+CBL-UNI-IMS-15,Cable Unipolar 1.5mm IMSA Rollo 100m,cables,unipolar,IMSA,standard,rollo_100m,true,24.0,0.14,0.65,0.0,0.2,0.15,cable unipolar 1.5mm imsa 100 metros
+CBL-UNI-IMS-25,Cable Unipolar 2.5mm IMSA Rollo 100m,cables,unipolar,IMSA,standard,rollo_100m,true,38.0,0.14,0.65,0.0,0.2,0.15,cable unipolar 2.5mm imsa 100 metros
+CBL-UNI-IMS-4,Cable Unipolar 4mm IMSA Rollo 100m,cables,unipolar,IMSA,standard,rollo_100m,true,60.0,0.14,0.65,0.0,0.2,0.15,cable unipolar 4mm imsa 100 metros
+CBL-UNI-IMS-6,Cable Unipolar 6mm IMSA Rollo 100m,cables,unipolar,IMSA,standard,rollo_100m,false,88.0,0.14,0.65,0.0,0.2,0.15,cable unipolar 6mm imsa 100 metros
+CBL-UNI-ARG-15,Cable Unipolar 1.5mm Argenplas Rollo 100m,cables,unipolar,Argenplas,economy,rollo_100m,true,18.72,0.14,0.65,0.0,0.2,0.15,cable unipolar 1.5mm argenplas 100 metros
+CBL-UNI-ARG-25,Cable Unipolar 2.5mm Argenplas Rollo 100m,cables,unipolar,Argenplas,economy,rollo_100m,true,29.64,0.14,0.65,0.0,0.2,0.15,cable unipolar 2.5mm argenplas 100 metros
+CBL-UNI-ARG-4,Cable Unipolar 4mm Argenplas Rollo 100m,cables,unipolar,Argenplas,economy,rollo_100m,true,46.8,0.14,0.65,0.0,0.2,0.15,cable unipolar 4mm argenplas 100 metros
+CBL-UNI-ARG-6,Cable Unipolar 6mm Argenplas Rollo 100m,cables,unipolar,Argenplas,economy,rollo_100m,false,68.64,0.14,0.65,0.0,0.2,0.15,cable unipolar 6mm argenplas 100 metros
+CBL-SUB-PRY-2X25,Cable Subterraneo 2x2.5mm Prysmian Rollo 50m,cables,subterraneo,Prysmian,premium,rollo_50m,false,70.2,0.14,0.65,0.0,0.2,0.15,cable subterraneo 2x2.5mm prysmian 50 metros
+CBL-SUB-PRY-3X25,Cable Subterraneo 3x2.5mm Prysmian Rollo 50m,cables,subterraneo,Prysmian,premium,rollo_50m,true,91.8,0.14,0.65,0.0,0.2,0.15,cable subterraneo 3x2.5mm prysmian 50 metros
+CBL-SUB-PRY-3X4,Cable Subterraneo 3x4mm Prysmian Rollo 50m,cables,subterraneo,Prysmian,premium,rollo_50m,false,137.7,0.14,0.65,0.0,0.2,0.15,cable subterraneo 3x4mm prysmian 50 metros
+CBL-SUB-IMS-2X25,Cable Subterraneo 2x2.5mm IMSA Rollo 50m,cables,subterraneo,IMSA,standard,rollo_50m,false,52.0,0.14,0.65,0.0,0.2,0.15,cable subterraneo 2x2.5mm imsa 50 metros
+CBL-SUB-IMS-3X25,Cable Subterraneo 3x2.5mm IMSA Rollo 50m,cables,subterraneo,IMSA,standard,rollo_50m,true,68.0,0.14,0.65,0.0,0.2,0.15,cable subterraneo 3x2.5mm imsa 50 metros
+CBL-SUB-IMS-3X4,Cable Subterraneo 3x4mm IMSA Rollo 50m,cables,subterraneo,IMSA,standard,rollo_50m,false,102.0,0.14,0.65,0.0,0.2,0.15,cable subterraneo 3x4mm imsa 50 metros
+CBL-SUB-ARG-2X25,Cable Subterraneo 2x2.5mm Argenplas Rollo 50m,cables,subterraneo,Argenplas,economy,rollo_50m,false,40.56,0.14,0.65,0.0,0.2,0.15,cable subterraneo 2x2.5mm argenplas 50 metros
+CBL-SUB-ARG-3X25,Cable Subterraneo 3x2.5mm Argenplas Rollo 50m,cables,subterraneo,Argenplas,economy,rollo_50m,true,53.04,0.14,0.65,0.0,0.2,0.15,cable subterraneo 3x2.5mm argenplas 50 metros
+CBL-SUB-ARG-3X4,Cable Subterraneo 3x4mm Argenplas Rollo 50m,cables,subterraneo,Argenplas,economy,rollo_50m,false,79.56,0.14,0.65,0.0,0.2,0.15,cable subterraneo 3x4mm argenplas 50 metros
+CBL-TPR-PRY-2X15,Cable Taller TPR 2x1.5mm Prysmian Rollo 50m,cables,taller_tpr,Prysmian,premium,rollo_50m,false,39.15,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 2x1.5mm prysmian
+CBL-TPR-PRY-2X25,Cable Taller TPR 2x2.5mm Prysmian Rollo 50m,cables,taller_tpr,Prysmian,premium,rollo_50m,false,59.4,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 2x2.5mm prysmian
+CBL-TPR-PRY-3X25,Cable Taller TPR 3x2.5mm Prysmian Rollo 50m,cables,taller_tpr,Prysmian,premium,rollo_50m,false,78.3,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 3x2.5mm prysmian
+CBL-TPR-IMS-2X15,Cable Taller TPR 2x1.5mm IMSA Rollo 50m,cables,taller_tpr,IMSA,standard,rollo_50m,false,29.0,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 2x1.5mm imsa
+CBL-TPR-IMS-2X25,Cable Taller TPR 2x2.5mm IMSA Rollo 50m,cables,taller_tpr,IMSA,standard,rollo_50m,false,44.0,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 2x2.5mm imsa
+CBL-TPR-IMS-3X25,Cable Taller TPR 3x2.5mm IMSA Rollo 50m,cables,taller_tpr,IMSA,standard,rollo_50m,false,58.0,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 3x2.5mm imsa
+CBL-TPR-ARG-2X15,Cable Taller TPR 2x1.5mm Argenplas Rollo 50m,cables,taller_tpr,Argenplas,economy,rollo_50m,false,22.62,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 2x1.5mm argenplas
+CBL-TPR-ARG-2X25,Cable Taller TPR 2x2.5mm Argenplas Rollo 50m,cables,taller_tpr,Argenplas,economy,rollo_50m,false,34.32,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 2x2.5mm argenplas
+CBL-TPR-ARG-3X25,Cable Taller TPR 3x2.5mm Argenplas Rollo 50m,cables,taller_tpr,Argenplas,economy,rollo_50m,false,45.24,0.14,0.65,0.0,0.2,0.15,cable tipo taller tpr 3x2.5mm argenplas
+PRO-TER-SCH-2x10A,Llave Termica Bipolar 2x10A Schneider,protecciones,termica_bipolar,Schneider,premium,unidad,false,7.83,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x10A schneider
+PRO-TER-SCH-2x16A,Llave Termica Bipolar 2x16A Schneider,protecciones,termica_bipolar,Schneider,premium,unidad,true,8.1,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x16A schneider
+PRO-TER-SCH-2x20A,Llave Termica Bipolar 2x20A Schneider,protecciones,termica_bipolar,Schneider,premium,unidad,true,8.37,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x20A schneider
+PRO-TER-SCH-2x25A,Llave Termica Bipolar 2x25A Schneider,protecciones,termica_bipolar,Schneider,premium,unidad,true,8.78,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x25A schneider
+PRO-TER-SCH-2x32A,Llave Termica Bipolar 2x32A Schneider,protecciones,termica_bipolar,Schneider,premium,unidad,false,9.45,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x32A schneider
+PRO-TER-SCH-2x40A,Llave Termica Bipolar 2x40A Schneider,protecciones,termica_bipolar,Schneider,premium,unidad,false,10.53,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x40A schneider
+PRO-TER-ABB-2x10A,Llave Termica Bipolar 2x10A ABB,protecciones,termica_bipolar,ABB,premium,unidad,false,7.83,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x10A abb
+PRO-TER-ABB-2x16A,Llave Termica Bipolar 2x16A ABB,protecciones,termica_bipolar,ABB,premium,unidad,true,8.1,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x16A abb
+PRO-TER-ABB-2x20A,Llave Termica Bipolar 2x20A ABB,protecciones,termica_bipolar,ABB,premium,unidad,true,8.37,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x20A abb
+PRO-TER-ABB-2x25A,Llave Termica Bipolar 2x25A ABB,protecciones,termica_bipolar,ABB,premium,unidad,true,8.78,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x25A abb
+PRO-TER-ABB-2x32A,Llave Termica Bipolar 2x32A ABB,protecciones,termica_bipolar,ABB,premium,unidad,false,9.45,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x32A abb
+PRO-TER-ABB-2x40A,Llave Termica Bipolar 2x40A ABB,protecciones,termica_bipolar,ABB,premium,unidad,false,10.53,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x40A abb
+PRO-TER-SIC-2x10A,Llave Termica Bipolar 2x10A Sica,protecciones,termica_bipolar,Sica,standard,unidad,false,5.8,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x10A sica
+PRO-TER-SIC-2x16A,Llave Termica Bipolar 2x16A Sica,protecciones,termica_bipolar,Sica,standard,unidad,true,6.0,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x16A sica
+PRO-TER-SIC-2x20A,Llave Termica Bipolar 2x20A Sica,protecciones,termica_bipolar,Sica,standard,unidad,true,6.2,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x20A sica
+PRO-TER-SIC-2x25A,Llave Termica Bipolar 2x25A Sica,protecciones,termica_bipolar,Sica,standard,unidad,true,6.5,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x25A sica
+PRO-TER-SIC-2x32A,Llave Termica Bipolar 2x32A Sica,protecciones,termica_bipolar,Sica,standard,unidad,false,7.0,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x32A sica
+PRO-TER-SIC-2x40A,Llave Termica Bipolar 2x40A Sica,protecciones,termica_bipolar,Sica,standard,unidad,false,7.8,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x40A sica
+PRO-TER-BAW-2x10A,Llave Termica Bipolar 2x10A Baw,protecciones,termica_bipolar,Baw,economy,unidad,false,4.52,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x10A baw
+PRO-TER-BAW-2x16A,Llave Termica Bipolar 2x16A Baw,protecciones,termica_bipolar,Baw,economy,unidad,true,4.68,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x16A baw
+PRO-TER-BAW-2x20A,Llave Termica Bipolar 2x20A Baw,protecciones,termica_bipolar,Baw,economy,unidad,true,4.84,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x20A baw
+PRO-TER-BAW-2x25A,Llave Termica Bipolar 2x25A Baw,protecciones,termica_bipolar,Baw,economy,unidad,true,5.07,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x25A baw
+PRO-TER-BAW-2x32A,Llave Termica Bipolar 2x32A Baw,protecciones,termica_bipolar,Baw,economy,unidad,false,5.46,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x32A baw
+PRO-TER-BAW-2x40A,Llave Termica Bipolar 2x40A Baw,protecciones,termica_bipolar,Baw,economy,unidad,false,6.08,0.22,0.15,0.0,0.7,0.15,llave termica bipolar 2x40A baw
+PRO-TER-SCH-4x25A,Llave Termica Tetrapolar 4x25A Schneider,protecciones,termica_tetrapolar,Schneider,premium,unidad,false,19.58,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x25A schneider
+PRO-TER-SCH-4x32A,Llave Termica Tetrapolar 4x32A Schneider,protecciones,termica_tetrapolar,Schneider,premium,unidad,false,20.93,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x32A schneider
+PRO-TER-SCH-4x40A,Llave Termica Tetrapolar 4x40A Schneider,protecciones,termica_tetrapolar,Schneider,premium,unidad,false,22.95,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x40A schneider
+PRO-TER-ABB-4x25A,Llave Termica Tetrapolar 4x25A ABB,protecciones,termica_tetrapolar,ABB,premium,unidad,false,19.58,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x25A abb
+PRO-TER-ABB-4x32A,Llave Termica Tetrapolar 4x32A ABB,protecciones,termica_tetrapolar,ABB,premium,unidad,false,20.93,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x32A abb
+PRO-TER-ABB-4x40A,Llave Termica Tetrapolar 4x40A ABB,protecciones,termica_tetrapolar,ABB,premium,unidad,false,22.95,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x40A abb
+PRO-TER-SIC-4x25A,Llave Termica Tetrapolar 4x25A Sica,protecciones,termica_tetrapolar,Sica,standard,unidad,false,14.5,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x25A sica
+PRO-TER-SIC-4x32A,Llave Termica Tetrapolar 4x32A Sica,protecciones,termica_tetrapolar,Sica,standard,unidad,false,15.5,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x32A sica
+PRO-TER-SIC-4x40A,Llave Termica Tetrapolar 4x40A Sica,protecciones,termica_tetrapolar,Sica,standard,unidad,false,17.0,0.22,0.15,0.0,0.7,0.15,termica tetrapolar 4x40A sica
+PRO-DIS-SCH-2x25A,Disyuntor Diferencial 2x25A 30mA Schneider,protecciones,disyuntor,Schneider,premium,unidad,true,24.3,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x25A 30ma schneider
+PRO-DIS-SCH-2x40A,Disyuntor Diferencial 2x40A 30mA Schneider,protecciones,disyuntor,Schneider,premium,unidad,true,28.35,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x40A 30ma schneider
+PRO-DIS-SCH-4x40A,Disyuntor Diferencial 4x40A 30mA Schneider,protecciones,disyuntor,Schneider,premium,unidad,false,39.15,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 4x40A 30ma schneider
+PRO-DIS-ABB-2x25A,Disyuntor Diferencial 2x25A 30mA ABB,protecciones,disyuntor,ABB,premium,unidad,true,24.3,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x25A 30ma abb
+PRO-DIS-ABB-2x40A,Disyuntor Diferencial 2x40A 30mA ABB,protecciones,disyuntor,ABB,premium,unidad,true,28.35,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x40A 30ma abb
+PRO-DIS-ABB-4x40A,Disyuntor Diferencial 4x40A 30mA ABB,protecciones,disyuntor,ABB,premium,unidad,false,39.15,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 4x40A 30ma abb
+PRO-DIS-SIC-2x25A,Disyuntor Diferencial 2x25A 30mA Sica,protecciones,disyuntor,Sica,standard,unidad,true,18.0,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x25A 30ma sica
+PRO-DIS-SIC-2x40A,Disyuntor Diferencial 2x40A 30mA Sica,protecciones,disyuntor,Sica,standard,unidad,true,21.0,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x40A 30ma sica
+PRO-DIS-SIC-4x40A,Disyuntor Diferencial 4x40A 30mA Sica,protecciones,disyuntor,Sica,standard,unidad,false,29.0,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 4x40A 30ma sica
+PRO-DIS-BAW-2x25A,Disyuntor Diferencial 2x25A 30mA Baw,protecciones,disyuntor,Baw,economy,unidad,true,14.04,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x25A 30ma baw
+PRO-DIS-BAW-2x40A,Disyuntor Diferencial 2x40A 30mA Baw,protecciones,disyuntor,Baw,economy,unidad,true,16.38,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 2x40A 30ma baw
+PRO-DIS-BAW-4x40A,Disyuntor Diferencial 4x40A 30mA Baw,protecciones,disyuntor,Baw,economy,unidad,false,22.62,0.22,0.15,0.0,0.7,0.15,disyuntor diferencial 4x40A 30ma baw
+PRO-TEN-SCH-40A,Protector de Tension Monofasico DIN 40A Schneider,protecciones,protector_tension,Schneider,premium,unidad,true,21.6,0.22,0.15,0.0,0.7,0.15,protector tension riel din 40A schneider
+PRO-TEN-SCH-63A,Protector de Tension Monofasico DIN 63A Schneider,protecciones,protector_tension,Schneider,premium,unidad,false,26.33,0.22,0.15,0.0,0.7,0.15,protector tension riel din 63A schneider
+PRO-TEN-SIC-40A,Protector de Tension Monofasico DIN 40A Sica,protecciones,protector_tension,Sica,standard,unidad,true,16.0,0.22,0.15,0.0,0.7,0.15,protector tension riel din 40A sica
+PRO-TEN-SIC-63A,Protector de Tension Monofasico DIN 63A Sica,protecciones,protector_tension,Sica,standard,unidad,false,19.5,0.22,0.15,0.0,0.7,0.15,protector tension riel din 63A sica
+PRO-TEN-BAW-40A,Protector de Tension Monofasico DIN 40A Baw,protecciones,protector_tension,Baw,economy,unidad,true,12.48,0.22,0.15,0.0,0.7,0.15,protector tension riel din 40A baw
+PRO-TEN-BAW-63A,Protector de Tension Monofasico DIN 63A Baw,protecciones,protector_tension,Baw,economy,unidad,false,15.21,0.22,0.15,0.0,0.7,0.15,protector tension riel din 63A baw
+LED-BUL-PHI-9W-FRIA,Pack x10 Lampara LED 9W Luz Fria Philips,iluminacion_led,bulbo_led,Philips,premium,pack_10u,true,14.85,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 9w luz fria philips
+LED-BUL-PHI-9W-CAL,Pack x10 Lampara LED 9W Luz Calida Philips,iluminacion_led,bulbo_led,Philips,premium,pack_10u,false,14.85,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 9w luz calida philips
+LED-BUL-PHI-12W-FRIA,Pack x10 Lampara LED 12W Luz Fria Philips,iluminacion_led,bulbo_led,Philips,premium,pack_10u,true,18.23,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 12w luz fria philips
+LED-BUL-PHI-15W-FRIA,Pack x10 Lampara LED 15W Luz Fria Philips,iluminacion_led,bulbo_led,Philips,premium,pack_10u,false,21.6,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 15w luz fria philips
+LED-BUL-MAC-9W-FRIA,Pack x10 Lampara LED 9W Luz Fria Macroled,iluminacion_led,bulbo_led,Macroled,standard,pack_10u,true,11.0,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 9w luz fria macroled
+LED-BUL-MAC-9W-CAL,Pack x10 Lampara LED 9W Luz Calida Macroled,iluminacion_led,bulbo_led,Macroled,standard,pack_10u,false,11.0,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 9w luz calida macroled
+LED-BUL-MAC-12W-FRIA,Pack x10 Lampara LED 12W Luz Fria Macroled,iluminacion_led,bulbo_led,Macroled,standard,pack_10u,true,13.5,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 12w luz fria macroled
+LED-BUL-MAC-15W-FRIA,Pack x10 Lampara LED 15W Luz Fria Macroled,iluminacion_led,bulbo_led,Macroled,standard,pack_10u,false,16.0,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 15w luz fria macroled
+LED-BUL-CAN-9W-FRIA,Pack x10 Lampara LED 9W Luz Fria Candela,iluminacion_led,bulbo_led,Candela,economy,pack_10u,true,8.58,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 9w luz fria candela
+LED-BUL-CAN-9W-CAL,Pack x10 Lampara LED 9W Luz Calida Candela,iluminacion_led,bulbo_led,Candela,economy,pack_10u,false,8.58,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 9w luz calida candela
+LED-BUL-CAN-12W-FRIA,Pack x10 Lampara LED 12W Luz Fria Candela,iluminacion_led,bulbo_led,Candela,economy,pack_10u,true,10.53,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 12w luz fria candela
+LED-BUL-CAN-15W-FRIA,Pack x10 Lampara LED 15W Luz Fria Candela,iluminacion_led,bulbo_led,Candela,economy,pack_10u,false,12.48,0.28,0.0,0.15,0.65,0.2,pack 10 lampara led 15w luz fria candela
+LED-PAN-PHI-18W-RED,Panel Plafon LED 18W Redondo Philips,iluminacion_led,panel_led,Philips,premium,unidad,true,8.78,0.28,0.0,0.15,0.65,0.2,panel plafon led 18w redondo philips
+LED-PAN-PHI-24W-CUA,Panel Plafon LED 24W Cuadrado Philips,iluminacion_led,panel_led,Philips,premium,unidad,false,12.15,0.28,0.0,0.15,0.65,0.2,panel plafon led 24w cuadrado philips
+LED-PAN-PHI-36W-60X60,Panel Plafon LED 36W 60x60cm Philips,iluminacion_led,panel_led,Philips,premium,unidad,false,25.65,0.28,0.0,0.15,0.65,0.2,panel plafon led 36w 60x60cm philips
+LED-PAN-MAC-18W-RED,Panel Plafon LED 18W Redondo Macroled,iluminacion_led,panel_led,Macroled,standard,unidad,true,6.5,0.28,0.0,0.15,0.65,0.2,panel plafon led 18w redondo macroled
+LED-PAN-MAC-24W-CUA,Panel Plafon LED 24W Cuadrado Macroled,iluminacion_led,panel_led,Macroled,standard,unidad,false,9.0,0.28,0.0,0.15,0.65,0.2,panel plafon led 24w cuadrado macroled
+LED-PAN-MAC-36W-60X60,Panel Plafon LED 36W 60x60cm Macroled,iluminacion_led,panel_led,Macroled,standard,unidad,false,19.0,0.28,0.0,0.15,0.65,0.2,panel plafon led 36w 60x60cm macroled
+LED-PAN-CAN-18W-RED,Panel Plafon LED 18W Redondo Candela,iluminacion_led,panel_led,Candela,economy,unidad,true,5.07,0.28,0.0,0.15,0.65,0.2,panel plafon led 18w redondo candela
+LED-PAN-CAN-24W-CUA,Panel Plafon LED 24W Cuadrado Candela,iluminacion_led,panel_led,Candela,economy,unidad,false,7.02,0.28,0.0,0.15,0.65,0.2,panel plafon led 24w cuadrado candela
+LED-PAN-CAN-36W-60X60,Panel Plafon LED 36W 60x60cm Candela,iluminacion_led,panel_led,Candela,economy,unidad,false,14.82,0.28,0.0,0.15,0.65,0.2,panel plafon led 36w 60x60cm candela
+LED-REF-PHI-30W,Reflector LED Exterior 30W IP65 Philips,iluminacion_led,reflector_led,Philips,premium,unidad,false,10.12,0.28,0.0,0.25,0.6,0.15,reflector led 30w exterior philips
+LED-REF-PHI-50W,Reflector LED Exterior 50W IP65 Philips,iluminacion_led,reflector_led,Philips,premium,unidad,true,14.18,0.28,0.0,0.25,0.6,0.15,reflector led 50w exterior philips
+LED-REF-PHI-100W,Reflector LED Exterior 100W IP65 Philips,iluminacion_led,reflector_led,Philips,premium,unidad,false,26.33,0.28,0.0,0.25,0.6,0.15,reflector led 100w exterior philips
+LED-REF-PHI-200W,Reflector LED Exterior 200W IP65 Philips,iluminacion_led,reflector_led,Philips,premium,unidad,false,48.6,0.28,0.0,0.25,0.6,0.15,reflector led 200w exterior philips
+LED-REF-MAC-30W,Reflector LED Exterior 30W IP65 Macroled,iluminacion_led,reflector_led,Macroled,standard,unidad,false,7.5,0.28,0.0,0.25,0.6,0.15,reflector led 30w exterior macroled
+LED-REF-MAC-50W,Reflector LED Exterior 50W IP65 Macroled,iluminacion_led,reflector_led,Macroled,standard,unidad,true,10.5,0.28,0.0,0.25,0.6,0.15,reflector led 50w exterior macroled
+LED-REF-MAC-100W,Reflector LED Exterior 100W IP65 Macroled,iluminacion_led,reflector_led,Macroled,standard,unidad,false,19.5,0.28,0.0,0.25,0.6,0.15,reflector led 100w exterior macroled
+LED-REF-MAC-200W,Reflector LED Exterior 200W IP65 Macroled,iluminacion_led,reflector_led,Macroled,standard,unidad,false,36.0,0.28,0.0,0.25,0.6,0.15,reflector led 200w exterior macroled
+LED-REF-CAN-30W,Reflector LED Exterior 30W IP65 Candela,iluminacion_led,reflector_led,Candela,economy,unidad,false,5.85,0.28,0.0,0.25,0.6,0.15,reflector led 30w exterior candela
+LED-REF-CAN-50W,Reflector LED Exterior 50W IP65 Candela,iluminacion_led,reflector_led,Candela,economy,unidad,true,8.19,0.28,0.0,0.25,0.6,0.15,reflector led 50w exterior candela
+LED-REF-CAN-100W,Reflector LED Exterior 100W IP65 Candela,iluminacion_led,reflector_led,Candela,economy,unidad,false,15.21,0.28,0.0,0.25,0.6,0.15,reflector led 100w exterior candela
+LED-REF-CAN-200W,Reflector LED Exterior 200W IP65 Candela,iluminacion_led,reflector_led,Candela,economy,unidad,false,28.08,0.28,0.0,0.25,0.6,0.15,reflector led 200w exterior candela
+LED-TUB-PHI-18W-FRIA,Pack x10 Tubo LED 18W 120cm Luz Fria Philips,iluminacion_led,tubo_led,Philips,premium,pack_10u,true,35.1,0.28,0.0,0.15,0.65,0.2,pack 10 tubo led 18w 120cm philips
+LED-TUB-PHI-18W-NEUT,Pack x10 Tubo LED 18W 120cm Luz Neutra Philips,iluminacion_led,tubo_led,Philips,premium,pack_10u,false,35.1,0.28,0.0,0.15,0.65,0.2,pack 10 tubo led 18w 120cm philips
+LED-TUB-MAC-18W-FRIA,Pack x10 Tubo LED 18W 120cm Luz Fria Macroled,iluminacion_led,tubo_led,Macroled,standard,pack_10u,true,26.0,0.28,0.0,0.15,0.65,0.2,pack 10 tubo led 18w 120cm macroled
+LED-TUB-MAC-18W-NEUT,Pack x10 Tubo LED 18W 120cm Luz Neutra Macroled,iluminacion_led,tubo_led,Macroled,standard,pack_10u,false,26.0,0.28,0.0,0.15,0.65,0.2,pack 10 tubo led 18w 120cm macroled
+LED-TUB-CAN-18W-FRIA,Pack x10 Tubo LED 18W 120cm Luz Fria Candela,iluminacion_led,tubo_led,Candela,economy,pack_10u,true,20.28,0.28,0.0,0.15,0.65,0.2,pack 10 tubo led 18w 120cm candela
+LED-TUB-CAN-18W-NEUT,Pack x10 Tubo LED 18W 120cm Luz Neutra Candela,iluminacion_led,tubo_led,Candela,economy,pack_10u,false,20.28,0.28,0.0,0.15,0.65,0.2,pack 10 tubo led 18w 120cm candela
+CAN-LLA-CAM-PYT,Pack x5 Bastidor Tapa Punto y Toma Cambre,canalizacion,llaves_modulos,Cambre,premium,pack_5u,false,18.9,0.3,0.05,0.0,0.35,0.6,llave armada punto y toma cambre
+CAN-LLA-CAM-2TM,Pack x5 Bastidor Tapa Doble Toma Cambre,canalizacion,llaves_modulos,Cambre,premium,pack_5u,false,20.25,0.3,0.05,0.0,0.35,0.6,llave armada doble toma cambre
+CAN-LLA-JEL-PYT,Pack x5 Bastidor Tapa Punto y Toma Jeluz,canalizacion,llaves_modulos,Jeluz,standard,pack_5u,false,14.0,0.3,0.05,0.0,0.35,0.6,llave armada punto y toma jeluz
+CAN-LLA-JEL-2TM,Pack x5 Bastidor Tapa Doble Toma Jeluz,canalizacion,llaves_modulos,Jeluz,standard,pack_5u,false,15.0,0.3,0.05,0.0,0.35,0.6,llave armada doble toma jeluz
+CAN-LLA-KAL-PYT,Pack x5 Bastidor Tapa Punto y Toma Kalop,canalizacion,llaves_modulos,Kalop,economy,pack_5u,false,10.92,0.3,0.05,0.0,0.35,0.6,llave armada punto y toma kalop
+CAN-LLA-KAL-2TM,Pack x5 Bastidor Tapa Doble Toma Kalop,canalizacion,llaves_modulos,Kalop,economy,pack_5u,false,11.7,0.3,0.05,0.0,0.35,0.6,llave armada doble toma kalop
+CAN-TAB-GEN-4B,Caja Tablero DIN Embutir 4 Bocas Genrod,canalizacion,tableros,Genrod,premium,unidad,false,9.45,0.3,0.05,0.0,0.35,0.6,tablero caja din 4 bocas genrod
+CAN-TAB-GEN-8B,Caja Tablero DIN Embutir 8 Bocas Genrod,canalizacion,tableros,Genrod,premium,unidad,true,14.85,0.3,0.05,0.0,0.35,0.6,tablero caja din 8 bocas genrod
+CAN-TAB-GEN-12B,Caja Tablero DIN Embutir 12 Bocas Genrod,canalizacion,tableros,Genrod,premium,unidad,false,20.25,0.3,0.05,0.0,0.35,0.6,tablero caja din 12 bocas genrod
+CAN-TAB-GEN-24B,Caja Tablero DIN Embutir 24 Bocas Genrod,canalizacion,tableros,Genrod,premium,unidad,false,35.1,0.3,0.05,0.0,0.35,0.6,tablero caja din 24 bocas genrod
+CAN-TAB-SIC-4B,Caja Tablero DIN Embutir 4 Bocas Sica,canalizacion,tableros,Sica,standard,unidad,false,7.0,0.3,0.05,0.0,0.35,0.6,tablero caja din 4 bocas sica
+CAN-TAB-SIC-8B,Caja Tablero DIN Embutir 8 Bocas Sica,canalizacion,tableros,Sica,standard,unidad,true,11.0,0.3,0.05,0.0,0.35,0.6,tablero caja din 8 bocas sica
+CAN-TAB-SIC-12B,Caja Tablero DIN Embutir 12 Bocas Sica,canalizacion,tableros,Sica,standard,unidad,false,15.0,0.3,0.05,0.0,0.35,0.6,tablero caja din 12 bocas sica
+CAN-TAB-SIC-24B,Caja Tablero DIN Embutir 24 Bocas Sica,canalizacion,tableros,Sica,standard,unidad,false,26.0,0.3,0.05,0.0,0.35,0.6,tablero caja din 24 bocas sica
+CAN-TAB-KAL-4B,Caja Tablero DIN Embutir 4 Bocas Kalop,canalizacion,tableros,Kalop,economy,unidad,false,5.46,0.3,0.05,0.0,0.35,0.6,tablero caja din 4 bocas kalop
+CAN-TAB-KAL-8B,Caja Tablero DIN Embutir 8 Bocas Kalop,canalizacion,tableros,Kalop,economy,unidad,true,8.58,0.3,0.05,0.0,0.35,0.6,tablero caja din 8 bocas kalop
+CAN-TAB-KAL-12B,Caja Tablero DIN Embutir 12 Bocas Kalop,canalizacion,tableros,Kalop,economy,unidad,false,11.7,0.3,0.05,0.0,0.35,0.6,tablero caja din 12 bocas kalop
+CAN-TAB-KAL-24B,Caja Tablero DIN Embutir 24 Bocas Kalop,canalizacion,tableros,Kalop,economy,unidad,false,20.28,0.3,0.05,0.0,0.35,0.6,tablero caja din 24 bocas kalop
+CAN-EST-GEN-115X115,Caja Estanca Derivacion IP65 115x115 Genrod,canalizacion,cajas_estancas,Genrod,premium,unidad,false,6.75,0.3,0.05,0.0,0.35,0.6,caja estanca ip65 115x115 genrod
+CAN-EST-GEN-150X110,Caja Estanca Derivacion IP65 150x110 Genrod,canalizacion,cajas_estancas,Genrod,premium,unidad,false,8.78,0.3,0.05,0.0,0.35,0.6,caja estanca ip65 150x110 genrod
+CAN-EST-GEN-220X170,Caja Estanca Derivacion IP65 220x170 Genrod,canalizacion,cajas_estancas,Genrod,premium,unidad,false,15.53,0.3,0.05,0.0,0.35,0.6,caja estanca ip65 220x170 genrod
+CAN-EST-ROK-115X115,Caja Estanca Derivacion IP65 115x115 Rok,canalizacion,cajas_estancas,Rok,standard,unidad,false,5.0,0.3,0.05,0.0,0.35,0.6,caja estanca ip65 115x115 rok
+CAN-EST-ROK-150X110,Caja Estanca Derivacion IP65 150x110 Rok,canalizacion,cajas_estancas,Rok,standard,unidad,false,6.5,0.3,0.05,0.0,0.35,0.6,caja estanca ip65 150x110 rok
+CAN-EST-ROK-220X170,Caja Estanca Derivacion IP65 220x170 Rok,canalizacion,cajas_estancas,Rok,standard,unidad,false,11.5,0.3,0.05,0.0,0.35,0.6,caja estanca ip65 220x170 rok
+CAN-COR-SIC-34,Cano Corrugado Ignifugo 3/4 pulgada Rollo 25m Sica,canalizacion,corrugado,Sica,standard,rollo_25m,false,8.5,0.3,0.0,0.0,0.3,0.7,cano corrugado 3/4 pulgada 25 metros sica
+CAN-COR-SIC-78,Cano Corrugado Ignifugo 7/8 pulgada Rollo 25m Sica,canalizacion,corrugado,Sica,standard,rollo_25m,false,10.5,0.3,0.0,0.0,0.3,0.7,cano corrugado 7/8 pulgada 25 metros sica
+CAN-COR-SIC-1P,Cano Corrugado Ignifugo 1 pulgada Rollo 25m Sica,canalizacion,corrugado,Sica,standard,rollo_25m,false,13.0,0.3,0.0,0.0,0.3,0.7,cano corrugado 1 pulgada 25 metros sica
+CAN-COR-KAL-34,Cano Corrugado Ignifugo 3/4 pulgada Rollo 25m Kalop,canalizacion,corrugado,Kalop,economy,rollo_25m,false,6.63,0.3,0.0,0.0,0.3,0.7,cano corrugado 3/4 pulgada 25 metros kalop
+CAN-COR-KAL-78,Cano Corrugado Ignifugo 7/8 pulgada Rollo 25m Kalop,canalizacion,corrugado,Kalop,economy,rollo_25m,false,8.19,0.3,0.0,0.0,0.3,0.7,cano corrugado 7/8 pulgada 25 metros kalop
+CAN-COR-KAL-1P,Cano Corrugado Ignifugo 1 pulgada Rollo 25m Kalop,canalizacion,corrugado,Kalop,economy,rollo_25m,false,10.14,0.3,0.0,0.0,0.3,0.7,cano corrugado 1 pulgada 25 metros kalop
+CAN-CIN-3M-NEG,Pack x10 Cinta Aisladora PVC 20m Negra 3M,canalizacion,cintas,3M,premium,pack_10u,true,16.2,0.3,0.0,0.0,0.4,0.6,pack 10 cinta aisladora 20 metros 3m
+CAN-CIN-3M-COL,Pack x10 Cinta Aisladora PVC 20m Colores 3M,canalizacion,cintas,3M,premium,pack_10u,false,16.2,0.3,0.0,0.0,0.4,0.6,pack 10 cinta aisladora 20 metros 3m
+CAN-CIN-TAC-NEG,Pack x10 Cinta Aisladora PVC 20m Negra Tacsa,canalizacion,cintas,Tacsa,standard,pack_10u,true,12.0,0.3,0.0,0.0,0.4,0.6,pack 10 cinta aisladora 20 metros tacsa
+CAN-CIN-TAC-COL,Pack x10 Cinta Aisladora PVC 20m Colores Tacsa,canalizacion,cintas,Tacsa,standard,pack_10u,false,12.0,0.3,0.0,0.0,0.4,0.6,pack 10 cinta aisladora 20 metros tacsa
