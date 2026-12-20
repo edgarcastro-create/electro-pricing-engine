@@ -1,0 +1,28 @@
+# Entornos virtuales y caché de Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Secretos y credenciales (NUNCA subir a GitHub)
+.env
+.env.local
+
+# Datos locales (se guardan en la nube, no en Git)
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/**/.gitkeep
+
+# Modelos locales y logs
+*.pkl
+*.joblib
+*.log
+mlruns/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/
